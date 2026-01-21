@@ -5,8 +5,8 @@ import { config } from '../config';
 const rootDiagramName = 'diagram';
 
 export function getRootDiagram(): string | null {
-  const { renderDir } = config;
-  const diagramPath = path.join(renderDir, `${rootDiagramName}.svg`);
+  const { diagramDir } = config;
+  const diagramPath = path.join(diagramDir, `${rootDiagramName}.puml`);
 
   return fs.existsSync(diagramPath) ? rootDiagramName : null;
 }
