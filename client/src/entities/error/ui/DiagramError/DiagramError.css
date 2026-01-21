@@ -1,0 +1,46 @@
+.diagram-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.diagram-error__content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.diagram-error__title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #dc2626;
+  margin: 0 0 12px 0;
+}
+
+.diagram-error__text {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+.diagram-error__button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.diagram-error__button:hover {
+  background-color: #2563eb;
+}
+
+.diagram-error__button:active {
+  background-color: #1d4ed8;
+}

@@ -1,0 +1,1 @@
+export { useDiagramName } from './useDiagramName';

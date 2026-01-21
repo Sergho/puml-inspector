@@ -1,0 +1,10 @@
+{
+  "name": "puml-inspector",
+  "version": "1.0.0",
+  "description": "PlantUML diagram viewer and navigator",
+  "scripts": {
+    "deps": "cd .scripts && bash ./install.sh",
+    "start": "cd .scripts && bash ./start.sh"
+  },
+  "author": "Sergho"
+}
